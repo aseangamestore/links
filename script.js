@@ -1,5 +1,5 @@
 // =========================================
-// ASIAGAME.STORE - Dynamic Loader v2
+
 // Support: Brand • Theme • Primary • Active
 // =========================================
 
@@ -50,12 +50,12 @@ fetch(`https://api.jsonbin.io/v3/b/${BIN_ID}/latest`, {
 
   if (data.theme) {
 
-    if (data.theme.primaryColor)
-      document.documentElement.style
-        .setProperty("--gold", data.theme.primaryColor);
+  // if (data.theme.primaryColor)
+  //   document.documentElement.style
+  //     .setProperty("--gold", data.theme.primaryColor);
 
-    // background dimatikan biar pakai gambar dari CSS
-  }
+  // background dimatikan biar pakai gambar dari CSS
+}
 
   /* ==========================
      LINKS SECTION
