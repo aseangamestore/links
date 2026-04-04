@@ -1,6 +1,5 @@
 // ============================
-// ADMIN PANEL REKBERNUSA.ID
-// FULL VERSION SAFE EDITION
+// FULL VERSION  EDITION
 // ============================
 
 const BIN_ID = "69ce86e1aaba882197bb1beb";
